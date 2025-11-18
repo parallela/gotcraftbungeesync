@@ -1,0 +1,7 @@
+name: GotCraftBungeeSync
+version: '1.0-SNAPSHOT'
+main: dev.gotcraft.gotCraftBungeeSync.GotCraftBungeeSync
+api-version: '1.21'
+author: GotCraft
+description: Paper plugin for cross-server synchronization via Redis
+softdepend: [PlaceholderAPI]

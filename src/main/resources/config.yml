@@ -1,0 +1,17 @@
+# GotCraft BungeeSync Configuration
+
+# Redis Configuration
+redis.host: 127.0.0.1
+redis.port: 6379
+redis.password:
+redis.keyPrefix: gcb
+
+# Update Intervals (in seconds)
+intervals.update: 3
+intervals.expire: 15
+
+# Server Name (used as identifier in Redis)
+# For Paper: use unique names like "hub", "survival", "kitpvp"
+# For BungeeCord: use "bungee" or "proxy"
+serverName: server
+

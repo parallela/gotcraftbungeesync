@@ -1,0 +1,6 @@
+name: GotCraftBungeeSync
+version: '1.0-SNAPSHOT'
+main: dev.gotcraft.gotCraftBungeeSync.bungee.BungeeGCBPlugin
+author: GotCraft
+description: BungeeCord plugin for cross-server synchronization via Redis
+
